@@ -1,0 +1,31 @@
+# ========================================
+# Multi-Agent Framework - Requirements
+# ========================================
+
+# Core Orchestration
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-google-genai>=2.0.0
+
+# Agent Frameworks
+crewai>=0.80.0
+agno>=2.5.0
+pyautogen>=0.4.0
+
+# Google Gemini Support
+google-generativeai>=0.8.0
+google-genai>=1.0.0
+litellm>=1.50.0
+
+# Tools & Utilities
+duckduckgo-search>=6.0.0
+python-dotenv>=1.0.0
+streamlit>=1.40.0
+
+# Optional: OpenAI (needed for AutoGen)
+# openai>=1.50.0
+
+# ========================================
+# Installation:
+# pip install -r requirements.txt
+# ========================================
